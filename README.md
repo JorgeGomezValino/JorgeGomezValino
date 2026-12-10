@@ -22,6 +22,7 @@ Interested in software engineering, artificial intelligence, data analytics and 
 | [Spacecraft Game](https://github.com/JorgeGomezValino/spacecraft-game-opengl) | C++, OpenGL, animation and collision checks |
 | [Solar System Simulation](https://github.com/JorgeGomezValino/solar-system-opengl) | C, OpenGL, GLUT, orbital animation and multiple cameras |
 | [3D Crane](https://github.com/JorgeGomezValino/crane-3d-opengl) | C++, OpenGL 3.3, GLSL shaders and interactive 3D transformations |
+| [Aura Nails Studio](https://github.com/JorgeGomezValino/aura-nails-figma) | Figma, mobile UX/UI, interactive prototyping and usability evaluation |
 
 ## Additional training
 
