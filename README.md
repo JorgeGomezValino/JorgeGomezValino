@@ -20,6 +20,7 @@ Interested in software engineering, artificial intelligence, data analytics and 
 | Project | Focus |
 | --- | --- |
 | [Hospital Management System](https://github.com/JorgeGomezValino/hospital-management-java) | Java Swing, JDBC, PostgreSQL and layered architecture |
+| [Store Management System](https://github.com/JorgeGomezValino/store-management-java) | Java Swing, PostgreSQL, JDBC, order and invoice management, SQL transactions |
 | [Distributed Systems](https://github.com/JorgeGomezValino/distributed-systems-java) | Java RMI, UDP multicast, RabbitMQ, SOAP, JADE and concurrent computing |
 | [Spacecraft Game](https://github.com/JorgeGomezValino/spacecraft-game-opengl) | C++, OpenGL, animation and collision checks |
 | [Solar System Simulation](https://github.com/JorgeGomezValino/solar-system-opengl) | C, OpenGL, GLUT, orbital animation and multiple cameras |
