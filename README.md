@@ -22,9 +22,7 @@ Interested in software engineering, artificial intelligence, data analytics and 
 | [Hospital Management System](https://github.com/JorgeGomezValino/hospital-management-java) | Java Swing, JDBC, PostgreSQL and layered architecture |
 | [Store Management System](https://github.com/JorgeGomezValino/store-management-java) | Java Swing, PostgreSQL, JDBC, order and invoice management, SQL transactions |
 | [Distributed Systems](https://github.com/JorgeGomezValino/distributed-systems-java) | Java RMI, UDP multicast, RabbitMQ, SOAP, JADE and concurrent computing |
-| [Spacecraft Game](https://github.com/JorgeGomezValino/spacecraft-game-opengl) | C++, OpenGL, animation and collision checks |
-| [Solar System Simulation](https://github.com/JorgeGomezValino/solar-system-opengl) | C, OpenGL, GLUT, orbital animation and multiple cameras |
-| [3D Crane](https://github.com/JorgeGomezValino/crane-3d-opengl) | C++, OpenGL 3.3, GLSL shaders and interactive 3D transformations |
+| [Computer Graphics](https://github.com/JorgeGomezValino/computer-graphics-opengl) | Three projects: spacecraft game, solar system simulation and 3D crane (C/C++, OpenGL, GLSL) |
 | [Aura Nails Studio](https://github.com/JorgeGomezValino/aura-nails-figma) | Figma, mobile UX/UI, interactive prototyping and usability evaluation |
 
 ## Additional training
